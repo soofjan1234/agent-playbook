@@ -1,4 +1,4 @@
 interface:
   display_name: "前端开发"
-  short_description: "Vue 前端开发约束与验证规则"
-  default_prompt: "在处理 Vue 前端 UI、路由、缓存、组件、Vitest 或构建链路变更时使用 frontend-work。"
+  short_description: "沿用项目测试体系，检查前端用例隔离并在浏览器中验证可见行为"
+  default_prompt: "使用 $frontend-work 检查本次改动涉及的测试隔离或浏览器交互。"

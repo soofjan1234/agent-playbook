@@ -1,4 +1,4 @@
 interface:
   display_name: "后端开发"
-  short_description: "后端开发约束与验证规则"
-  default_prompt: "在处理 Go 后端 API、service、middleware、持久化、Docker 或服务端配置变更时使用 backend-work。"
+  short_description: "检查后端运行环境差异、持久化状态的失效条件和重启恢复路径"
+  default_prompt: "使用 $backend-work 核对这次后端改动涉及的运行环境、持久化状态与恢复条件。"

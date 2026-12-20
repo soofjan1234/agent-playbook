@@ -1,4 +1,4 @@
 interface:
   display_name: "系统化排障"
-  short_description: "通过稳定复现、证据追踪和单一假设定位根因并完成回归验证"
-  default_prompt: "使用 $debug-work 系统排查这个故障并修复根因。"
+  short_description: "从现有证据定位失败原因，按需扩展调查并核实修复后的原始症状"
+  default_prompt: "使用 $debug-work 系统排查这个故障并说明支持根因判断的证据。"

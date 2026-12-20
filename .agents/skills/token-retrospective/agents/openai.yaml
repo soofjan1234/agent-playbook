@@ -1,7 +1,7 @@
 interface:
   display_name: "Token Retrospective"
-  short_description: "Reflect on slow turns and extract compact durable rules."
-  default_prompt: "Use $token-retrospective to explain why this turn took long and suggest one AGENTS.md rule."
+  short_description: "分析单次任务的时间和 Token 开销，找出最早可避免的重复工作"
+  default_prompt: "使用 $token-retrospective 分析这次任务为什么耗时，以及下次怎样避免额外开销。"
 
 policy:
   allow_implicit_invocation: true
